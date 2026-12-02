@@ -14,19 +14,20 @@ Physics-informed graph neural networks for streamflow imputation and probabilist
 
 The study presents a two-stage framework to improve streamflow forecasting in data-scarce river basins by addressing missing and inconsistent streamflow observations.The framework is evaluated across 25 gauge stations in the Godavari River Basin (GRB), India.
 
-Repository Overview
+## Repository Overview
 
 The framework consists of two interconnected modelling stages:
 
-Streamflow imputation: A physics-informed spatial-temporal graph neural network (STGNN) combining GraphSAGE convolutional layers and a bidirectional LSTM to reconstruct missing streamflow observations.
+**1. Streamflow imputation:** A physics-informed spatial-temporal graph neural network (STGNN) combining GraphSAGE convolutional layers and a bidirectional LSTM to reconstruct missing streamflow observations.
 
-Probabilistic streamflow forecasting: A graph-based encoder–decoder LSTM with Luong multiplicative attention and a Continuous Monotone Asymmetric Laplacian (CMAL) distribution to generate multi-step probabilistic forecasts.
+**2. Probabilistic streamflow forecasting:** A graph-based encoder–decoder LSTM with Luong multiplicative attention and a Continuous Monotone Asymmetric Laplacian (CMAL) distribution to generate multi-step probabilistic forecasts.
 
 The repository also includes notebooks used to generate the figures presented in the main manuscript and supplementary material.
 
-Repository Structure
+## Repository Structure
 
-godavari-streamflow-imputation-forecasting/
+```text
+repository/
 │
 ├── 01_Imputation/
 │   ├── Imputation_model.py
@@ -37,9 +38,12 @@ godavari-streamflow-imputation-forecasting/
 │   └── README.md
 │
 ├── 03_manuscript_figures/
-│   └── manuscript_plot.ipynb
+│   ├── manuscript_plot.ipynb
+│   └── README.md
 │
 ├── 04_Supplementary_Figures/
-│   └── supplementary_plot.ipynb
+│   ├── supplementary_plot.ipynb
+│   └── README.md
 │
-├── README.md
+└── README.md
+```
