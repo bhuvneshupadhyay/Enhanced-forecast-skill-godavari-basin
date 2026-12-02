@@ -1,2 +1,35 @@
 # godavari-streamflow-imputation-forecasting
 Physics-informed graph neural networks for streamflow imputation and probabilistic multi-step flood forecasting across the Godavari River Basin, India
+The study presents a two-stage framework to improve streamflow forecasting in data-scarce river basins by addressing missing and inconsistent streamflow observations.
+
+The framework is evaluated across 25 gauge stations in the Godavari River Basin (GRB), India.
+
+Repository Overview
+
+The framework consists of two interconnected modelling stages:
+
+Streamflow imputation: A physics-informed spatial-temporal graph neural network (STGNN) combining GraphSAGE convolutional layers and a bidirectional LSTM to reconstruct missing streamflow observations.
+
+Probabilistic streamflow forecasting: A graph-based encoder–decoder LSTM with Luong multiplicative attention and a Continuous Monotone Asymmetric Laplacian (CMAL) distribution to generate multi-step probabilistic forecasts.
+
+The repository also includes notebooks used to generate the figures presented in the main manuscript and supplementary material.
+
+Repository Structure
+
+godavari-streamflow-imputation-forecasting/
+│
+├── 01_Imputation/
+│   ├── Imputation_model.py
+│   └── README.md
+│
+├── 02_Forecasting/
+│   ├── Flood_forecast_model.py
+│   └── README.md
+│
+├── 03_manuscript_figures/
+│   └── manuscript_plot.ipynb
+│
+├── 04_Supplementary_Figures/
+│   └── supplementary_plot.ipynb
+│
+├── README.md
