@@ -1,16 +1,18 @@
-#Enhanced Forecast Skill in Dendritic Catchment Through Streamflow Imputation: Application of Physics-Informed Graph Neural Network
+# Enhanced Forecast Skill in Dendritic Catchment Through Streamflow Imputation: Application of Physics-Informed Graph Neural Network
 
-Bhuvnesh Upadhyay¹, Nanditha J. S.¹, Anukesh Krishnan Kutty Ambika², Aabila Tharzeen³, Forrest M. Hoffman²
+**Bhuvnesh Upadhyay¹, Nanditha J. S.¹, Anukesh Krishnan Kutty Ambika², Aabila Tharzeen³, Forrest M. Hoffman²**
 
 ¹ Kotak School of Sustainability, Indian Institute of Technology Kanpur, Kanpur, Uttar Pradesh, India – 208016
 
 ² Oak Ridge National Laboratory, Oak Ridge, Tennessee, USA
 
 ³ College of Medicine, Pennsylvania State University, Hershey, Pennsylvania, USA
-Physics-informed graph neural networks for streamflow imputation and probabilistic multi-step flood forecasting across the Godavari River Basin, India
-The study presents a two-stage framework to improve streamflow forecasting in data-scarce river basins by addressing missing and inconsistent streamflow observations.
 
-The framework is evaluated across 25 gauge stations in the Godavari River Basin (GRB), India.
+---
+
+Physics-informed graph neural networks for streamflow imputation and probabilistic multi-step flood forecasting across the Godavari River Basin, India.
+
+The study presents a two-stage framework to improve streamflow forecasting in data-scarce river basins by addressing missing and inconsistent streamflow observations.The framework is evaluated across 25 gauge stations in the Godavari River Basin (GRB), India.
 
 Repository Overview
 
